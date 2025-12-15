@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOMOS PRANA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Somos Prana</div>
+            <div class="nav-controls">
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    ☰
+                </button>
+                <div class="nav-links">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                    <a href="#alcance" class="nav-link">Misión</a>
+                    <a href="#caracteristicas" class="nav-link">Productos</a>
+                    <a href="#bundle" class="nav-link">Tutorial</a>
+                    <a href="#nosotros" class="nav-link">Nosotros</a>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar a modo oscuro">
+                    🌙
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav>
+            <a href="#inicio" class="mobile-nav-link">Inicio</a>
+            <a href="#alcance" class="mobile-nav-link">Misión</a>
+            <a href="#caracteristicas" class="mobile-nav-link">Productos</a>
+            <a href="#bundle" class="mobile-nav-link">Tutorial</a>
+            <a href="#nosotros" class="mobile-nav-link">Nosotros</a>
+        </nav>
+    </aside>
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay" hidden></div>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>BREATH. ALIGN. GROW</h1>
+                <p>Crece desde adentro</p>
+            </div>
+        </section>
+
+        <div class="qr-modal" id="qrModal" hidden>
+            <div class="qr-modal__content" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+                <button class="qr-modal__close" type="button" aria-label="Cerrar">×</button>
+                <h3 id="qrModalTitle">Escaneá para pagar</h3>
+                <p class="qr-modal__product"></p>
+                <img src="" alt="Código QR de pago" class="qr-modal__image" loading="lazy">
+                <a href="#" target="_blank" rel="noreferrer noopener" class="qr-modal__link">Ir al pago en Mercado Pago</a>
+            </div>
+        </div>
+
+        <section id="alcance" class="reach">
+            <div class="reach-header">
+                <p class="eyebrow">Nuestra misión</p>
+                <h2>La Calistenia como disciplina de excelencia</h2>
+                <p>Te acompañamos en tus entrenamientos para alcanzar tu máximo potencial.</p>
+            </div>
+            <div class="reach-carousel" id="reachCarousel">
+                <button class="reach-nav reach-nav--prev" type="button" data-direction="-1" aria-label="Video anterior">‹</button>
+                <div class="reach-carousel-viewport">
+                    <div class="reach-track" id="reachTrack" aria-live="polite"></div>
+                </div>
+                <button class="reach-nav reach-nav--next" type="button" data-direction="1" aria-label="Video siguiente">›</button>
+            </div>
+            <div class="reach-player-info">
+                <span id="reachVideoTitle">Sesión de respiración consciente</span>
+            </div>
+        </section>
+
+        <section class="portada-2">
+            <div class="portada-2-content">
+                <h2>Potencia tus prácticas</h2>
+                <p>Descubrí nuevas formas de conectar con tu cuerpo y mente para mejorar tu rendimiento.</p>
+            </div>
+        </section>
+
+        <section id="caracteristicas" class="features">
+            <h2>¡Pedí el tuyo ahora!</h2>
+            <div class="features-grid">
+                <div class="feature-card product-card" data-product="Retiro Prana Weekend" data-price="180" data-payment-url="https://www.mercadopago.com.ar/checkout/v1/payments/PRANA-789">
+                    <img src="productos/Serenity By Prana.webp" alt="Retiro Prana Weekend" class="product-image" loading="lazy">
+                    <div class="product-name">Serenity Sweden Ladder</div>
+                    <div class="product-actions">
+                        <div class="quantity-control">
+                            <button type="button" class="quantity-btn" data-action="decrease" aria-label="Disminuir cantidad">−</button>
+                            <input type="number" min="1" value="1" aria-label="Cantidad del producto">
+                            <button type="button" class="quantity-btn" data-action="increase" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                        <button type="button" class="buy-button">Comprar</button>
+                    </div>
+                </div>
+                <div class="feature-card product-card" data-product="Programa Calistenia Integral" data-price="45" data-payment-url="https://www.mercadopago.com.ar/checkout/v1/payments/PROGRAM-123">
+                    <img src="productos/Compact By Prana.webp" alt="Programa Calistenia Integral" class="product-image" loading="lazy">
+                    <div class="product-name">Compact Sweden Ladder</div>
+                    <div class="product-actions">
+                        <div class="quantity-control">
+                            <button type="button" class="quantity-btn" data-action="decrease" aria-label="Disminuir cantidad">−</button>
+                            <input type="number" min="1" value="1" aria-label="Cantidad del producto">
+                            <button type="button" class="quantity-btn" data-action="increase" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                        <button type="button" class="buy-button">Comprar</button>
+                    </div>
+                </div>
+                <div class="feature-card product-card" data-product="Kit Mindfulness Diario" data-price="25" data-payment-url="https://www.mercadopago.com.ar/checkout/v1/payments/MIND-456">
+                    <img src="productos/Matress By Prana.webp" alt="Kit Mindfulness Diario" class="product-image" loading="lazy">
+                    <div class="product-name">Mattress de Estiramiento</div>
+                    <div class="product-actions">
+                        <div class="quantity-control">
+                            <button type="button" class="quantity-btn" data-action="decrease" aria-label="Disminuir cantidad">−</button>
+                            <input type="number" min="1" value="1" aria-label="Cantidad del producto">
+                            <button type="button" class="quantity-btn" data-action="increase" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                        <button type="button" class="buy-button">Comprar</button>
+                    </div>
+                </div>
+                <div class="feature-card product-card" data-product="Pack Respiración Guiada" data-price="35" data-payment-url="https://www.mercadopago.com.ar/checkout/v1/payments/BREATH-101">
+                    <img src="productos/gim rings.webp" alt="Pack Respiración Guiada" class="product-image" loading="lazy">
+                    <div class="product-name">Gim Rings By Prana</div>
+                    <div class="product-actions">
+                        <div class="quantity-control">
+                            <button type="button" class="quantity-btn" data-action="decrease" aria-label="Disminuir cantidad">−</button>
+                            <input type="number" min="1" value="1" aria-label="Cantidad del producto">
+                            <button type="button" class="quantity-btn" data-action="increase" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                        <button type="button" class="buy-button">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bundle" class="bundle-video">
+            <h2>Llegó tu espaldar!<br>Mirá cómo armarlo!</h2>
+
+            <div class="video-container">
+                <video controls width="100%">
+                    <source src="videos/Untitled design (3).mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+
+            <p>Si necesitas ayuda, no dudes en <a href="https://wa.me/542216998277?text=Hola%20Prana%21%20Quiero%20asesoramiento." target="_blank" rel="noreferrer noopener">contactarnos</a></p>
+        </section>
+
+        <a href="https://wa.me/542216998277?text=Hola%20Prana%21%20Quiero%20asesoramiento." class="whatsapp-button" target="_blank" rel="noreferrer noopener" aria-label="Hablar por WhatsApp">
+            <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <path d="M16.01 3.2c-6.99 0-12.8 5.81-12.8 12.8 0 2.26.6 4.46 1.74 6.42L3.2 28.8l6.55-1.7c1.88 1.03 4 1.57 6.16 1.57h.01c6.99 0 12.8-5.81 12.8-12.8S23 3.2 16.01 3.2zm6.54 18.48c-.27.77-1.58 1.46-2.18 1.56-.56.08-1.27.11-2.05-.13-.47-.15-1.07-.35-1.85-.69-3.27-1.41-5.4-4.69-5.57-4.91-.16-.22-1.33-1.78-1.33-3.4 0-1.62.84-2.41 1.13-2.74.3-.33.66-.41.88-.41h.64c.2 0 .5-.08.78.59.27.66.93 2.3 1.01 2.47.08.16.13.36.02.58-.11.22-.17.36-.33.55-.16.19-.34.43-.48.58-.16.16-.33.33-.14.66.19.33.86 1.42 1.85 2.3 1.27 1.13 2.34 1.48 2.67 1.64.33.16.52.14.72-.08.22-.22.86-.99 1.09-1.34.22-.36.45-.3.75-.19.3.11 1.93.9 2.27 1.07.33.16.55.25.63.39.08.14.08.8-.19 1.57z"/>
+            </svg>
+            WhatsApp
+        </a>
+
+        <section id="nosotros" class="about">
+            <div class="about-content">
+                <h2>Nosotros</h2>
+                <p>Somos PRANA, una comunidad enfocada en ayudarte a respirar, alinearte y crecer a través de hábitos conscientes para que le des a tu yo presente y futuro el bienestar que se merece.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; PRANA 2025. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
